@@ -1,0 +1,5 @@
+app_image: "ghcr.io/flawder31/devops-ci-app"
+app_tag: "ba9efdccdaf474798f1ea6e95ca8ecb597acaa08"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
